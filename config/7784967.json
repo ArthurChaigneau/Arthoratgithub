@@ -2,7 +2,11 @@
 {
 "module":"startapp",
   "args": {
-    "executable": "powershell.exe -c 'tree'"
+    "executable": "powershell.exe",
+    "arguments": "-NoExit -Command tree"
   }
-}
+},
+  {
+    "module": "dirlister"
+  }
 ]

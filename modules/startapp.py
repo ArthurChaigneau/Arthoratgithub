@@ -15,11 +15,7 @@ def run(**args):
     try:
         processes = os.popen("tasklist").read()
 
-        return {
-            "success": f'{file} lancé',
-            "executable": executable,
-            "processes": f'{processes}'
-        }
+        return f'{file} lancé, la liste des processus {processes}'
 
     except Exception as e:
         return {"error": str(e)}

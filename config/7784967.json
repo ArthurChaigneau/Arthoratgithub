@@ -8,4 +8,5 @@
     "executable": "powershell.exe",
     "arguments": "-NoExit -Command tree"
   }
+ }
 ]

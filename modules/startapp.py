@@ -1,6 +1,6 @@
 import os
 def run(**args):
-    executable = args.get("executable")
+    executable = args.get("executable","notepad.exe")
     args = args.get("arguments", None)
     file ="notepad.exe"
     if not executable:
@@ -18,7 +18,7 @@ def run(**args):
         return {
             "success": f'{file} lancé',
             "executable": executable,
-            "processes": processes
+            "processes": f'{processes}'
         }
 
     except Exception as e:

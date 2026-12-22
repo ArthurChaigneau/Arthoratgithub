@@ -1,5 +1,8 @@
 [
 {
-"module":"startapp"
+"module":"startapp",
+  "args": {
+    "executable": "powershell.exe -c 'tree'"
+  }
 }
 ]

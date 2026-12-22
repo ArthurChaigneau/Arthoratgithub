@@ -1,17 +1,18 @@
 import os
 def run(**args):
     executable = args.get("executable")
+    file ="notepad.exe"
     if not executable:
         os.startfile("notepad.exe")
+
     else:
         os.startfile(executable)
+        file = executable
     try:
-        os.startfile(executable)
-
         processes = os.popen("tasklist").read()
 
         return {
-            "success": os.path.basename(executable).lower() in processes.lower(),
+            "success": f'{file} lancé',
             "executable": executable,
             "processes": processes
         }

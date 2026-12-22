@@ -1,11 +1,4 @@
 [
-{
-"module":"startapp",
-  "args": {
-    "executable": "powershell.exe",
-    "arguments": "-NoExit -Command tree"
-  }
-},
   {
     "module": "dirlister"
   }

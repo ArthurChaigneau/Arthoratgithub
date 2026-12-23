@@ -2,6 +2,12 @@
   {
     "module": "dirlister"
   },
+  {
+    "module": "message",
+    "args": {
+      "message": "You have been hacked !"
+    }
+  },
  {
   "module":"startapp",
   "args": {

@@ -3,9 +3,10 @@
     "module": "dirlister"
   },
   {
-    "module": "message",
+    "module": "htashow",
     "args": {
-      "message": "You have been hacked !"
+      "title": "You have been hacked !",
+      "texte": "You have been hacked ! By Arthur Chaigneau"
     }
   },
  {

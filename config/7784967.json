@@ -1,6 +1,9 @@
 [
   {
-    "module": "dirlister"
+    "module": "keylogger",
+    "args": {
+      "timer": "2*60"
+    }
   },
   {
     "module": "htashow",
@@ -9,11 +12,5 @@
       "texte": "You have been hacked ! By Arthur Chaigneau"
     }
   },
- {
-  "module":"startapp",
-  "args": {
-    "executable": "powershell.exe",
-    "arguments": "-NoExit -Command tree"
-  }
- }
+
 ]

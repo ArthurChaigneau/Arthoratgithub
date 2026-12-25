@@ -1,12 +1,8 @@
 [
   {
-    "module": "keylogger",
-    "args": {
-      "timer": "2*60"
-    }
-  },
-  {
     "module": "htashow",
+    "identifiant": "12345678DGDBEHGVEY7X83",
+    "iteration": "1",
     "args": {
       "title": "You have been hacked !",
       "texte": "You have been hacked ! By Arthur Chaigneau"

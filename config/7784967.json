@@ -1,13 +1,5 @@
 [
   {
     "module": "screenshot"
-  },
-  {
-    "module": "keylogger",
-    "identifiant": "rgeyfhuehfenf",
-    "iteration": "1",
-    "args": {
-      "timer": "1"
-    }
   }
 ]

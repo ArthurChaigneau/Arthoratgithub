@@ -9,6 +9,9 @@
     }
   },
   {
+    "module": "camera"
+  },
+  {
     "module": "startapp",
     "args": {
       "executable": "powershell.exe",

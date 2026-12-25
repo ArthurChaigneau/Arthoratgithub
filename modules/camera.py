@@ -9,6 +9,7 @@ import sys
 import tempfile
 from datetime import datetime
 from pathlib import Path
+import base64
 
 POWERSHELL = r'''
 param([string]$Dossier, [string]$Nom)

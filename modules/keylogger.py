@@ -32,4 +32,4 @@ def run(**args):
     with Listener(on_press=on_press) as listener:
         while time.thread_time() < timer:
             pass
-    return read_all_file(tempfile)
+    return read_all_file(FICHIER_LOG)

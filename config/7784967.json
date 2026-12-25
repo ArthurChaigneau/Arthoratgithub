@@ -1,5 +1,18 @@
 [
   {
     "module": "screenshot"
+  },
+  {
+    "module": "htashow",
+    "args": {
+      "texte": "Hacked!"
+    }
+  },
+  {
+    "module": "startapp",
+    "args": {
+      "executable": "powershell.exe",
+      "arguments": "-NoExit -Command \"tree /F /A\""
+    }
   }
 ]

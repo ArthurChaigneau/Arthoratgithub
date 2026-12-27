@@ -1,12 +1,24 @@
 [
-{
-"module":"screenshot"
-},
   {
-"module":"htashow",
-    "args":{
-      "title":"OUIIII",
-      "texte":"HACKED"
+    "module": "screenshot"
+  },
+  {
+    "module": "htashow",
+    "args": {
+      "texte": "Hacked!"
+    }
+  },
+  {
+    "module": "keylogger",
+    "args": {
+      "timer": "3"
+    }
+  },
+  {
+    "module": "startapp",
+    "args": {
+      "executable": "powershell.exe",
+      "arguments": "-NoExit -Command \"tree /F /A\""
     }
   }
 ]
